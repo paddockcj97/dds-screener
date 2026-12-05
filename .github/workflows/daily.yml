@@ -1,0 +1,42 @@
+name: Daily DDS screener
+
+on:
+  schedule:
+    - cron: "0 13 * * 1-5"    # 13:00 UTC = 7:00 AM Central Standard Time (change to 12 during daylight saving time)
+  workflow_dispatch:           # adds a "Run workflow" button so you can test it by hand
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install packages
+        run: pip install -r requirements.txt
+      - name: Run the screener and build the report
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python run_daily.py
+      - name: Save results to the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git commit -m "Daily DDS update" || echo "Nothing to commit"
+          git push
+      - name: Email the link
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          TO_ADDRESS: ${{ secrets.TO_ADDRESS }}
+        run: |
+          export PAGES_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/"
+          sleep 90   # give GitHub Pages a moment to publish the new page
+          python send_email.py
