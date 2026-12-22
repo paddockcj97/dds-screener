@@ -1,61 +1,61 @@
 Ticker,Name,Styles,PE,PB,Price,Sector,Status,discount,implied_growth,assumed_growth,price_gap,exp_gap,V,durability,trajectory,balance,M,DDS
-CTSH,Cognizant Technology Solutions ,"classic_value, quality_value",10.895986,1.8164948,59.709999084472656,Technology,OK,0.29822709605138453,-0.036888288249761925,0.021023461876948257,85.20774172896701,100.0,91.1246450373802,0.8833333333333333,0.9149328474881906,1.0,0.9314751637554137,84.88034365834767
-UHS,"Universal Health Services, Inc.","classic_value, quality_value, garp",8.088946,1.421709,187.33999633789062,Healthcare,OK,0.44296681592792175,-0.028456193127773644,0.06769242374869588,100.0,100.0,100.0,0.6499999999999999,0.8649205945684915,0.9027941873932108,0.7976752485962274,79.76752485962274
-TTE,TotalEnergies SE,"classic_value, quality_value",8.358606,1.3566144,81.58000183105469,Energy,OK,0.30594645667366727,-0.0595814747233922,0.0,87.41327333533351,100.0,92.4479640012001,0.7065257202601203,0.6499999999999999,0.9032813721657544,0.7457984259314873,68.94754603266584
-SHEL,Shell PLC,"classic_value, quality_value",8.126736,1.3515621,93.62000274658203,Energy,OK,0.4408309402925311,-0.09478989590461837,0.0,100.0,100.0,100.0,0.5987586613079953,0.6499999999999999,0.8170269985235181,0.6825490362527609,68.25490362527609
-BP,BP p.l.c.,"classic_value, quality_value",20.222223,6.981903,41.86000061035156,Energy,OK,0.4945351014028091,-0.11127338503803838,0.0,100.0,100.0,100.0,0.5976182883797567,0.6499999999999999,0.6973673946957877,0.6470427241732926,64.70427241732925
-URBN,"Urban Outfitters, Inc.","classic_value, quality_value, garp",10.632622,1.996565,69.75,Consumer Cyclical,OK,0.18324611349477726,0.03208973062043474,0.0655380260858634,52.35603242707923,83.62073866357164,64.86191492167619,0.5430688726823949,0.9612738670131542,0.9798695679558342,0.7997546469055883,51.87361786580545
-DHI,"D.R. Horton, Inc.","classic_value, quality_value",12.917904,1.5339801,130.60000610351562,Consumer Cyclical,OK,0.22420044296413133,-0.04144389848188984,0.0,64.05726941832324,100.0,78.43436165099394,0.6719732591855517,0.503781113894684,0.8145805396127233,0.6508925508077509,51.052341725993074
-EOG,"EOG Resources, Inc.","classic_value, quality_value",9.131053,2.2216637,141.44000244140625,Energy,OK,0.018877393886873373,-0.003118302112058602,0.0,5.393541110535249,7.795755280146505,6.354426778379752,0.6481647893050174,0.6499999999999999,1.0,0.7496633232866389,4.763680696261775
-MATX,"Matson, Inc.","classic_value, quality_value, garp",11.112069,1.9568255,193.35000610351562,Industrials,OK,-0.2617067513440019,0.03817233570118883,0.0,0.0,0.0,0.0,0.43107548940958873,0.6499999999999999,1.0,0.6543682645978297,0.0
-CVX,Chevron Corporation,"classic_value, quality_value",14.726139,2.013937,200.57000732421875,Energy,OK,-0.46397946411093005,0.06275186284869105,0.0,0.0,0.0,0.0,0.6499999999999999,0.6499999999999999,1.0,0.7503701876218076,0.0
-PSX,Phillips 66,"classic_value, quality_value",7.743324,2.8004136,246.47000122070312,Energy,OK,-0.8612080433048694,0.10277830687438094,0.0,0.0,0.0,0.0,0.6100887089677125,0.5024230562349008,0.5357326019061723,0.5476085347276327,0.0
-SU,Suncor Energy  Inc.,"classic_value, quality_value, garp",9.462751,2.1629615,66.05000305175781,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-E,ENI S.p.A.,"classic_value, quality_value, garp",14.680232,1.1902145,50.5,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-CVE,Cenovus Energy Inc,"classic_value, quality_value, garp",7.55102,1.8651513,25.899999618530273,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-SMCI,"Super Micro Computer, Inc.","classic_value, quality_value, garp",5.4978905,1.4505984,26.059999465942383,Technology,needs positive free cash flow,,,,,,,,,,,
-PR,Permian Resources Corporation,"classic_value, quality_value, garp",10.092308,1.3406909,19.68000030517578,Energy,revenue data incomplete,,,,,,,,,,,
-FSLR,"First Solar, Inc.","classic_value, quality_value, garp",8.572821,1.4768753,149.50999450683594,Technology,revenue data incomplete,,,,,,,,,,,
-PAAS,Pan American Silver Corp.,"classic_value, quality_value, garp",8.88189,1.8857621,33.84000015258789,Basic Materials,revenue data incomplete,,,,,,,,,,,
-TXT,Textron Inc.,"classic_value, quality_value, garp",14.021391,1.6422741,78.66000366210938,Industrials,revenue data incomplete,,,,,,,,,,,
-RRC,Range Resources Corporation,"classic_value, quality_value, garp",12.204244,2.2068202,46.0099983215332,Energy,revenue data incomplete,,,,,,,,,,,
-AR,Antero Resources Corporation,"classic_value, quality_value, garp",7.301339,1.1625675,32.709999084472656,Energy,revenue data incomplete,,,,,,,,,,,
-IAG,Iamgold Corporation,"classic_value, quality_value, garp",7.376624,2.0907977,17.040000915527344,Basic Materials,revenue data incomplete,,,,,,,,,,,
-AA,Alcoa Corporation,"classic_value, quality_value, garp",6.070588,1.156395,36.119998931884766,Basic Materials,revenue data incomplete,,,,,,,,,,,
-HMY,Harmony Gold Mining Company Lim,"classic_value, quality_value, garp",5.2814813,1.9438218,14.260000228881836,Basic Materials,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-HBM,Hudbay Minerals Inc.,"classic_value, quality_value, garp",12.30719,1.6896985,18.829999923706055,Basic Materials,revenue data incomplete,,,,,,,,,,,
-EGO,Eldorado Gold Corporation,"classic_value, quality_value, garp",9.634552,1.0871195,29.0,Basic Materials,revenue data incomplete,,,,,,,,,,,
-APTV,Aptiv PLC,"classic_value, quality_value, garp",10.125698,0.8400732,36.25,Consumer Cyclical,revenue data incomplete,,,,,,,,,,,
-G,Genpact Limited,"classic_value, quality_value, garp",12.611765,2.6474037,42.880001068115234,Technology,revenue data incomplete,,,,,,,,,,,
-GAP,"Gap, Inc. (The)","classic_value, quality_value, garp",5.53719,1.6737448,20.100000381469727,Consumer Cyclical,revenue data incomplete,,,,,,,,,,,
-NFG,National Fuel Gas Company,"classic_value, quality_value, garp",9.609065,1.6170862,67.83999633789062,Energy,revenue data incomplete,,,,,,,,,,,
-CIG,Comp En De Mn Cemig,"classic_value, quality_value, garp",6.2580647,0.90811974,1.940000057220459,Utilities,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-TAL,TAL Education Group,"classic_value, quality_value, garp",7.3235292,1.317112,9.960000038146973,Consumer Defensive,revenue data incomplete,,,,,,,,,,,
-BVN,Buenaventura Mining Company Inc,"classic_value, quality_value, garp",4.387712,1.1511312,20.709999084472656,Basic Materials,revenue data incomplete,,,,,,,,,,,
-SKHY,SK hynix Inc.,"classic_value, quality_value",7.5706925,4.0488,132.25999450683594,Technology,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-COP,ConocoPhillips,"classic_value, quality_value",13.678609,2.3257606,129.80999755859375,Energy,revenue data incomplete,,,,,,,,,,,
-RIO,Rio Tinto Plc,"classic_value, quality_value",10.391599,1.9046792,76.69000244140625,Basic Materials,revenue data incomplete,,,,,,,,,,,
-PDD,PDD Holdings Inc.,"classic_value, quality_value",9.511957,1.7295991,87.51000213623047,Consumer Cyclical,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-NEM,Newmont Corporation,"quality_value, garp",12.310905,3.1025612,106.12000274658203,Basic Materials,revenue data incomplete,,,,,,,,,,,
-PBR,Petroleo Brasileiro S.A. Petrob,"classic_value, quality_value",3.8588517,1.035258,16.1299991607666,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-CVS,CVS Health Corporation,"classic_value, quality_value",9.176539,1.2563605,79.01000213623047,Healthcare,revenue data incomplete,,,,,,,,,,,
-PBR-A,Petroleo Brasileiro S.A. Petrob,"classic_value, quality_value",3.4591348,0.92358124,14.390000343322754,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-CNQ,Canadian Natural Resources Limi,"classic_value, quality_value",8.903808,2.7195518,44.43000030517578,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-EQNR,Equinor ASA,"classic_value, quality_value",7.6356277,3.9875257,37.720001220703125,Energy,revenue data incomplete,,,,,,,,,,,
-AEM,Agnico Eagle Mines Limited,"classic_value, quality_value",13.653877,2.8550456,167.25999450683594,Basic Materials,revenue data incomplete,,,,,,,,,,,
-AMX,"America Movil, S.A.B. de C.V.","quality_value, garp",14.155171,3.4209046,24.6299991607666,Communication Services,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-FDX,FedEx Corporation,"quality_value, garp",16.156652,2.038639,301.1600036621094,Industrials,revenue data incomplete,,,,,,,,,,,
-NTES,"NetEase, Inc.","classic_value, quality_value",14.615279,13.1935835,107.12999725341797,Communication Services,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-CI,The Cigna Group,"classic_value, quality_value",11.186649,1.5488831,254.72000122070312,Healthcare,revenue data incomplete,,,,,,,,,,,
-B,Barrick Mining Corporation,"classic_value, quality_value",8.791878,2.0459511,34.63999938964844,Basic Materials,revenue data incomplete,,,,,,,,,,,
-OXY,Occidental Petroleum Corporatio,"classic_value, quality_value",11.167038,1.4372115,50.13999938964844,Energy,revenue data incomplete,,,,,,,,,,,
-VST,Vistra Corp.,"quality_value, garp",18.306284,12.224456,139.86000061035156,Utilities,revenue data incomplete,,,,,,,,,,,
-DVN,Devon Energy Corporation,"classic_value, quality_value",9.366133,1.1115034,40.93000030517578,Energy,revenue data incomplete,,,,,,,,,,,
+CTSH,Cognizant Technology Solutions ,"classic_value, quality_value",11.259813,1.8326186,60.2400016784668,Technology,OK,0.291997964160738,-0.03544776424057067,0.021023461876948257,83.42798976021085,100.0,90.05679385612652,0.8833333333333333,0.9149328474881906,1.0,0.9314751637554137,83.88566680442298
+UHS,"Universal Health Services, Inc.","classic_value, quality_value, garp",8.2085495,1.4427302,190.11000061035156,Healthcare,OK,0.43473053787761573,-0.02606190534948244,0.06769242374869588,100.0,100.0,100.0,0.6499999999999999,0.8649205945684915,0.9027941873932108,0.7976752485962274,79.76752485962274
+SHEL,Shell PLC,"classic_value, quality_value",8.270833,1.375527,95.27999877929688,Energy,OK,0.4309161956492965,-0.09192371048195341,0.0,100.0,100.0,100.0,0.5987586613079953,0.6499999999999999,0.8170269985235181,0.6825490362527609,68.25490362527609
+TTE,TotalEnergies SE,"classic_value, quality_value",8.3073845,1.3842188,83.23999786376953,Energy,OK,0.29182380280563525,-0.05630081424589267,0.0,83.37822937303865,100.0,90.02693762382319,0.7065257202601203,0.6499999999999999,0.9032813721657544,0.7457984259314873,67.14194837127953
+BP,BP p.l.c.,"classic_value, quality_value",12.581121,7.113669,42.650001525878906,Energy,OK,0.48499573860213185,-0.10821866640299599,0.0,100.0,100.0,100.0,0.5976182883797567,0.6499999999999999,0.6973673946957877,0.6470427241732926,64.70427241732925
+URBN,"Urban Outfitters, Inc.","classic_value, quality_value, garp",10.219219,1.9481894,68.05999755859375,Consumer Cyclical,OK,0.2030355910893561,0.02805382357329881,0.0655380260858634,58.01016888267318,93.71050628141148,72.2903038421685,0.5430688726823949,0.9612738670131542,0.9798695679558342,0.7997546469055883,57.81450642399116
+DHI,"D.R. Horton, Inc.","classic_value, quality_value",13.031504,1.5061429,128.22999572753906,Consumer Cyclical,OK,0.2382789491963262,-0.04442797809129412,0.0,68.07969977037892,100.0,80.84781986222735,0.6719732591855517,0.503781113894684,0.8145805396127233,0.6508925508077509,52.62324369737071
+EOG,"EOG Resources, Inc.","classic_value, quality_value",9.268561,2.2551208,143.57000732421875,Energy,OK,0.004102253151674229,-0.0006727245633953438,0.0,1.1720723290497799,1.6818114084883595,1.3759679608252116,0.6481647893050174,0.6499999999999999,1.0,0.7496633232866389,1.031512714248168
+MATX,"Matson, Inc.","classic_value, quality_value, garp",11.1613455,1.9813174,195.77000427246094,Industrials,OK,-0.27749846549767887,0.040223027292566146,0.0,0.0,0.0,0.0,0.43107548940958873,0.6499999999999999,1.0,0.6543682645978297,0.0
+CVX,Chevron Corporation,"classic_value, quality_value",14.999266,2.0512896,204.2899932861328,Energy,OK,-0.49113199368241167,0.06580012724231177,0.0,0.0,0.0,0.0,0.6499999999999999,0.6499999999999999,1.0,0.7503701876218076,0.0
+PSX,Phillips 66,"classic_value, quality_value",7.9730597,2.8246148,248.60000610351562,Energy,OK,-0.877292687279936,0.1042218428678719,0.0,0.0,0.0,0.0,0.6100887089677125,0.5024230562349008,0.5357326019061723,0.5476085347276327,0.0
+SU,Suncor Energy  Inc.,"classic_value, quality_value, garp",9.815635,2.179335,66.55000305175781,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+E,ENI S.p.A.,"classic_value, quality_value, garp",15.265487,1.2196753,51.75,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+CVE,Cenovus Energy Inc,"classic_value, quality_value, garp",7.690265,1.8773936,26.06999969482422,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+SMCI,"Super Micro Computer, Inc.","classic_value, quality_value, garp",5.762527,1.4723073,26.450000762939453,Technology,needs positive free cash flow,,,,,,,,,,,
+PR,Permian Resources Corporation,"classic_value, quality_value, garp",10.147208,1.3618094,19.989999771118164,Energy,revenue data incomplete,,,,,,,,,,,
+FSLR,"First Solar, Inc.","classic_value, quality_value, garp",8.85772,1.5128316,153.14999389648438,Technology,revenue data incomplete,,,,,,,,,,,
+TXT,Textron Inc.,"classic_value, quality_value, garp",14.43705,1.6758878,80.2699966430664,Industrials,revenue data incomplete,,,,,,,,,,,
+RRC,Range Resources Corporation,"classic_value, quality_value, garp",12.068966,2.1823587,45.5,Energy,revenue data incomplete,,,,,,,,,,,
+AR,Antero Resources Corporation,"classic_value, quality_value, garp",7.395034,1.1643445,32.7599983215332,Energy,revenue data incomplete,,,,,,,,,,,
+AA,Alcoa Corporation,"classic_value, quality_value, garp",6.358261,1.1704818,36.560001373291016,Basic Materials,revenue data incomplete,,,,,,,,,,,
+IAG,Iamgold Corporation,"classic_value, quality_value, garp",7.591111,2.0957055,17.079999923706055,Basic Materials,revenue data incomplete,,,,,,,,,,,
+HMY,Harmony Gold Mining Company Lim,"classic_value, quality_value, garp",5.251825,1.9615425,14.390000343322754,Basic Materials,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+HBM,Hudbay Minerals Inc.,"classic_value, quality_value, garp",12.215687,1.6771357,18.690000534057617,Basic Materials,revenue data incomplete,,,,,,,,,,,
+APTV,Aptiv PLC,"classic_value, quality_value, garp",10.5,0.87112695,37.59000015258789,Consumer Cyclical,revenue data incomplete,,,,,,,,,,,
+EGO,Eldorado Gold Corporation,"classic_value, quality_value, garp",9.651162,1.0889938,29.049999237060547,Basic Materials,revenue data incomplete,,,,,,,,,,,
+G,Genpact Limited,"classic_value, quality_value, garp",11.918768,2.6270297,42.54999923706055,Technology,revenue data incomplete,,,,,,,,,,,
+GAP,"Gap, Inc. (The)","classic_value, quality_value, garp",5.2286496,1.5804813,18.979999542236328,Consumer Cyclical,revenue data incomplete,,,,,,,,,,,
+NFG,National Fuel Gas Company,"classic_value, quality_value, garp",9.776353,1.6359172,68.62999725341797,Energy,revenue data incomplete,,,,,,,,,,,
+CIG,Comp En De Mn Cemig,"classic_value, quality_value, garp",6.354839,0.92216283,1.9700000286102295,Utilities,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+TAL,TAL Education Group,"classic_value, quality_value, garp",7.6106877,1.3184344,9.970000267028809,Consumer Defensive,revenue data incomplete,,,,,,,,,,,
+BVN,Buenaventura Mining Company Inc,"classic_value, quality_value, garp",4.413136,1.1578012,20.829999923706055,Basic Materials,revenue data incomplete,,,,,,,,,,,
+SKHY,SK hynix Inc.,"classic_value, quality_value",7.2700605,4.021555,131.3699951171875,Technology,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+COP,ConocoPhillips,"classic_value, quality_value",13.948366,2.371627,132.3699951171875,Energy,revenue data incomplete,,,,,,,,,,,
+RIO,Rio Tinto Plc,"classic_value, quality_value",10.58672,1.940443,78.12999725341797,Basic Materials,revenue data incomplete,,,,,,,,,,,
+PDD,PDD Holdings Inc.,"classic_value, quality_value",9.67365,1.7341449,87.73999786376953,Consumer Cyclical,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+NEM,Newmont Corporation,"quality_value, garp",12.37703,3.119226,106.69000244140625,Basic Materials,revenue data incomplete,,,,,,,,,,,
+PBR,Petroleo Brasileiro S.A. Petrob,"classic_value, quality_value",3.8886259,1.0532291,16.40999984741211,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+CVS,CVS Health Corporation,"classic_value, quality_value",9.188154,1.2579507,79.11000061035156,Healthcare,revenue data incomplete,,,,,,,,,,,
+PBR-A,Petroleo Brasileiro S.A. Petrob,"classic_value, quality_value",3.4786732,0.94219404,14.680000305175781,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+CNQ,Canadian Natural Resources Limi,"classic_value, quality_value",8.995993,2.747708,44.88999938964844,Energy,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+EQNR,Equinor ASA,"classic_value, quality_value",7.914938,4.032983,38.150001525878906,Energy,revenue data incomplete,,,,,,,,,,,
+AEM,Agnico Eagle Mines Limited,"classic_value, quality_value",13.724898,2.8698964,168.1300048828125,Basic Materials,revenue data incomplete,,,,,,,,,,,
+AMX,"America Movil, S.A.B. de C.V.","quality_value, garp",14.430232,3.4472942,24.81999969482422,Communication Services,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+FDX,FedEx Corporation,"quality_value, garp",16.338007,2.0515685,303.07000732421875,Industrials,revenue data incomplete,,,,,,,,,,,
+CI,The Cigna Group,"classic_value, quality_value",11.491623,1.5848202,260.6300048828125,Healthcare,revenue data incomplete,,,,,,,,,,,
+NTES,"NetEase, Inc.","classic_value, quality_value",14.750688,13.188657,107.08999633789062,Communication Services,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+B,Barrick Mining Corporation,"classic_value, quality_value",8.953963,2.0678046,35.0099983215332,Basic Materials,revenue data incomplete,,,,,,,,,,,
+OXY,Occidental Petroleum Corporatio,"classic_value, quality_value",11.15536,1.4612893,50.97999954223633,Energy,revenue data incomplete,,,,,,,,,,,
+VST,Vistra Corp.,"quality_value, garp",20.12162,13.014596,148.89999389648438,Utilities,revenue data incomplete,,,,,,,,,,,
+DVN,Devon Energy Corporation,"classic_value, quality_value",9.850118,1.1421899,42.060001373291016,Energy,revenue data incomplete,,,,,,,,,,,
+FOXA,Fox Corporation,"classic_value, quality_value",15.268086,2.4277692,71.76000213623047,Communication Services,revenue data incomplete,,,,,,,,,,,
 ABEV,Ambev S.A.,"classic_value, quality_value",13.789474,2.2336164,2.619999885559082,Consumer Defensive,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-FOXA,Fox Corporation,"classic_value, quality_value",14.557447,2.314771,68.41999816894531,Communication Services,revenue data incomplete,,,,,,,,,,,
-AU,AngloGold Ashanti PLC,"quality_value, garp",9.725617,4.031371,74.79000091552734,Basic Materials,revenue data incomplete,,,,,,,,,,,
-UAL,"United Airlines Holdings, Inc.","classic_value, quality_value",9.632101,1.9547634,106.81999969482422,Industrials,revenue data incomplete,,,,,,,,,,,
-UMC,United Microelectronics Corpora,"classic_value, quality_value",12.504672,2.3083935,13.380000114440918,Technology,currency mismatch (foreign company) - skipped,,,,,,,,,,,
-GFI,Gold Fields Limited,"quality_value, garp",7.4844723,7.176891,36.150001525878906,Basic Materials,revenue data incomplete,,,,,,,,,,,
-VG,"Venture Global, Inc.","classic_value, garp",5.146789,2.5523205,11.220000267028809,Energy,needs positive free cash flow,,,,,,,,,,,
-EXPE,"Expedia Group, Inc.","quality_value, garp",13.699709,16.873743,234.9499969482422,Consumer Cyclical,revenue data incomplete,,,,,,,,,,,
+AU,AngloGold Ashanti PLC,"quality_value, garp",9.737321,4.0362225,74.87999725341797,Basic Materials,revenue data incomplete,,,,,,,,,,,
+UAL,"United Airlines Holdings, Inc.","classic_value, quality_value",9.753663,1.9490906,106.51000213623047,Industrials,revenue data incomplete,,,,,,,,,,,
+UMC,United Microelectronics Corpora,"classic_value, quality_value",12.392523,2.2876904,13.260000228881836,Technology,currency mismatch (foreign company) - skipped,,,,,,,,,,,
+GFI,Gold Fields Limited,"quality_value, garp",7.4303274,7.198729,36.2599983215332,Basic Materials,revenue data incomplete,,,,,,,,,,,
+VG,"Venture Global, Inc.","classic_value, garp",5.3961353,2.5409465,11.170000076293945,Energy,needs positive free cash flow,,,,,,,,,,,
+EXPE,"Expedia Group, Inc.","quality_value, garp",13.879251,17.00517,236.77999877929688,Consumer Cyclical,revenue data incomplete,,,,,,,,,,,
+FOX,Fox Corporation,"classic_value, quality_value",13.644681,2.1696324,64.12999725341797,Communication Services,revenue data incomplete,,,,,,,,,,,
